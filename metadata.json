@@ -1,0 +1,6 @@
+{
+  "name": "The Stock Solutions — Multi-Asset Trading & Brokerage Platform",
+  "description": "Multi-asset trading platform for Indian Equities, F&O, Commodities, Forex, and Crypto with ₹0 account opening, ₹0 AMC, flexible margin leverage, and instant withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
